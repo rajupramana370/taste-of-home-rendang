@@ -9,9 +9,9 @@ before the long, low simmer that beads oil on top.
 import os
 
 LINE = (
-    "Grandma's beef rendang: toast the grated coconut till it smells "
-    "like popcorn, then simmer low until oil beads on top — that's "
-    "when neighbours invent errands past our door."
+    "Grandma's beef rendang: toast grated coconut till it smells like "
+    "popcorn and turns the colour of weak tea, then simmer low till "
+    "oil beads on top — neighbours invent errands past our door."
 )
 
 
